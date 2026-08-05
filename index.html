@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Cue Club Coventry — Where Coventry Comes to Play</title>
+<meta name="description" content="Coventry's high-end private members' club for pool, snooker, darts and poker. Ten championship pool tables, two match-grade snooker tables.">
+<meta name="theme-color" content="#0b0d0c">
+<link rel="canonical" href="https://www.cueclubcoventry.com/">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Cue Club Coventry — Where Coventry Comes to Play">
+<meta property="og:description" content="Coventry's high-end private members' club for pool, snooker, darts and poker. Ten championship pool tables, two match-grade snooker tables.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="The Cue Club Coventry — Where Coventry Comes to Play">
+<meta name="twitter:description" content="Coventry's high-end private members' club for pool, snooker, darts and poker.">
+
+<!-- Inline SVG favicon (no external asset / network call needed) -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23123c2d'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%23ede8de'/%3E%3Ccircle cx='27' cy='27' r='5' fill='none' stroke='%23c9a227' stroke-width='2'/%3E%3C/svg%3E">
+
+<!-- LocalBusiness structured data — real facts gathered from the project research -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsActivityLocation",
+  "name": "The Cue Club Coventry",
+  "description": "High-end private members' club for pool, snooker, darts and poker.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Kenpas Hall, Kenpas Highway",
+    "addressLocality": "Coventry",
+    "postalCode": "CV3 6AW",
+    "addressCountry": "GB"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "12:00", "closes": "23:59" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "12:00", "closes": "01:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "11:00", "closes": "01:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "23:59" }
+  ],
+  "email": "holly@cueclubcoventry.com"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  /* ============================================================
+     DESIGN TOKENS — chosen to match the Cue Club brand and atmosphere
+     ============================================================ */
+  :root{
+    --bg:        #0b0d0c;
+    --bg-raise:  #121512;
+    --felt:      #123c2d;
+    --felt-2:    #1c5a43;
+    --brass:     #c9a227;
+    --brass-2:   #e6c765;
+    --cream:     #ede8de;
+    --smoke:     #8b9088;
+    --line:      rgba(237,232,222,0.12);
+    --line-2:    rgba(201,162,39,0.35);
+
+    --display: 'Fraunces', serif;
+    --body: 'Inter', sans-serif;
+    --mono: 'IBM Plex Mono', monospace;
+
+    --ease: cubic-bezier(.16,.84,.44,1);
+  }
+
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  html{ background:var(--bg); scroll-behavior:auto; }
+  body{
+    background:var(--bg);
+    color:var(--cream);
+    font-family:var(--body);
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{ background:var(--brass); color:var(--bg); }
+
+  a{ color:inherit; text-decoration:none; }
+  img{ display:block; max-width:100%; }
+
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:0.72rem;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    color:var(--brass-2);
+    display:flex;
+    align-items:center;
+    gap:0.75rem;
+  }
+  .eyebrow::before{
+    content:'';
+    width:28px; height:1px;
+    background:var(--brass);
+    display:inline-block;
+  }
+
+  h1,h2,h3{ font-family:var(--display); font-weight:400; line-height:1.05; letter-spacing:-0.01em; }
+
+  section{ position:relative; }
+
+  .wrap{
+    max-width:1280px;
+    margin:0 auto;
+    padding-left:clamp(1.5rem, 5vw, 5rem);
+    padding-right:clamp(1.5rem, 5vw, 5rem);
+  }
+
+  /* focus visibility */
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible{
+    outline:2px solid var(--brass-2);
+    outline-offset:3px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important; }
+  }
+
+  /* ============================================================
+     NAV
+     ============================================================ */
+  .nav{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:1.5rem clamp(1.5rem, 5vw, 5rem);
+    mix-blend-mode:difference;
+  }
+  .nav.menu-open{ mix-blend-mode:normal; }
+  .nav-mark{ font-family:var(--display); font-size:1.15rem; letter-spacing:0.01em; color:var(--cream); }
+  .nav-mark b{ color:var(--brass-2); font-weight:500; }
+  .nav-links{ display:flex; gap:2.2rem; font-size:0.82rem; letter-spacing:0.03em; }
+  .nav-links a{ opacity:0.75; transition:opacity 0.3s var(--ease); }
+  .nav-links a:hover{ opacity:1; }
+  .nav-cta{
+    font-family:var(--mono); font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase;
+    border:1px solid var(--cream); padding:0.55rem 1.1rem; border-radius:2px;
+  }
+  .nav-burger{
+    display:none; z-index:210; position:relative;
+    width:32px; height:22px; background:none; border:none; padding:0; cursor:pointer;
+  }
+  .nav-burger span{
+    position:absolute; left:0; width:100%; height:1px; background:var(--cream);
+    transition:transform 0.35s var(--ease), opacity 0.25s var(--ease), top 0.35s var(--ease);
+  }
+  .nav-burger span:nth-child(1){ top:0; }
+  .nav-burger span:nth-child(2){ top:50%; }
+  .nav-burger span:nth-child(3){ top:100%; }
+  .nav.menu-open .nav-burger span:nth-child(1){ top:50%; transform:rotate(45deg); }
+  .nav.menu-open .nav-burger span:nth-child(2){ opacity:0; }
+  .nav.menu-open .nav-burger span:nth-child(3){ top:50%; transform:rotate(-45deg); }
+
+  .mobile-menu{
+    position:fixed; inset:0; z-index:150;
+    background:var(--bg-raise);
+    display:flex; flex-direction:column; align-items:flex-start; justify-content:center;
+    gap:1.9rem;
+    padding:0 clamp(1.5rem, 8vw, 5rem);
+    transform:translateX(100%);
+    transition:transform 0.5s var(--ease);
+    visibility:hidden;
+  }
+  .mobile-menu.open{ transform:translateX(0); visibility:visible; }
+  .mobile-menu a{
+    font-family:var(--display); font-size:clamp(2rem,9vw,2.8rem); color:var(--cream);
+    opacity:0; transform:translateY(18px);
+    transition:opacity 0.5s var(--ease), transform 0.5s var(--ease);
+  }
+  .mobile-menu.open a{ opacity:1; transform:translateY(0); }
+  .mobile-menu a:nth-child(1){ transition-delay:0.08s; }
+  .mobile-menu a:nth-child(2){ transition-delay:0.14s; }
+  .mobile-menu a:nth-child(3){ transition-delay:0.20s; }
+  .mobile-menu a:nth-child(4){ transition-delay:0.26s; }
+  .mobile-menu a:nth-child(5){ transition-delay:0.32s; }
+  .mobile-menu-foot{
+    position:absolute; bottom:clamp(2rem,6vh,3.5rem); left:clamp(1.5rem,8vw,5rem);
+    font-family:var(--mono); font-size:0.75rem; letter-spacing:0.08em; color:var(--smoke); text-transform:uppercase;
+  }
+  body.menu-lock{ overflow:hidden; }
+
+  @media (max-width:820px){
+    .nav-links{ display:none; }
+    .nav-cta{ display:none; }
+    .nav-burger{ display:block; }
+  }
+  @media (min-width:821px){
+    .mobile-menu{ display:none; }
+  }
+
+  /* ============================================================
+     HERO
+     ============================================================ */
+  .hero{
+    position:relative;
+    height:100svh;
+    min-height:560px;
+    display:flex; flex-direction:column; justify-content:flex-end;
+    overflow:hidden;
+    background:radial-gradient(ellipse 120% 80% at 50% 0%, #16211a 0%, #0b0d0c 62%);
+  }
+  #hero-canvas{ position:absolute; inset:0; z-index:1; opacity:0.9; }
+  .hero-vignette{
+    position:absolute; inset:0; z-index:2; pointer-events:none;
+    background:
+      radial-gradient(ellipse 70% 55% at 50% 105%, rgba(18,60,45,0.55), transparent 60%),
+      linear-gradient(to bottom, rgba(11,13,12,0.15) 0%, rgba(11,13,12,0.05) 40%, rgba(11,13,12,0.85) 100%);
+  }
+  .hero-inner{
+    position:relative; z-index:3;
+    padding:0 clamp(1.5rem, 5vw, 5rem) clamp(2.5rem, 6vw, 5rem);
+    width:100%;
+  }
+  .hero-eyebrow{ margin-bottom:1.6rem; opacity:0; }
+  .hero h1{
+    font-size:clamp(3rem, 9vw, 7.2rem);
+    color:var(--cream);
+    max-width:16em;
+  }
+  .hero h1 .line{ display:block; overflow:hidden; }
+  .hero h1 .line span{ display:block; transform:translateY(110%); }
+  .hero h1 em{ font-style:italic; font-weight:300; color:var(--brass-2); }
+
+  .hero-foot{
+    margin-top:2.4rem;
+    display:flex; align-items:flex-end; justify-content:space-between; gap:2rem;
+    flex-wrap:wrap;
+    opacity:0;
+  }
+  .hero-sub{ max-width:30ch; color:var(--smoke); font-size:1rem; line-height:1.6; }
+  .hero-scroll{
+    font-family:var(--mono); font-size:0.7rem; letter-spacing:0.15em; text-transform:uppercase;
+    color:var(--smoke); display:flex; align-items:center; gap:0.7rem;
+  }
+  .hero-scroll .stick{ width:1px; height:34px; background:linear-gradient(var(--brass-2), transparent); position:relative; overflow:hidden; }
+  .hero-scroll .stick i{ position:absolute; top:-100%; left:0; width:100%; height:100%; background:var(--brass-2); animation:stickfall 1.8s ease-in-out infinite; }
+  @keyframes stickfall{ to{ top:100%; } }
+
+  /* ============================================================
+     MARQUEE STRIP
+     ============================================================ */
+  .marquee{
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    background:var(--bg-raise);
+    padding:0.9rem 0;
+    overflow:hidden;
+    white-space:nowrap;
+  }
+  .marquee-track{ display:inline-flex; gap:3rem; animation:scrollmarquee 28s linear infinite; }
+  .marquee-track span{
+    font-family:var(--mono); font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--smoke);
+    display:inline-flex; align-items:center; gap:3rem;
+  }
+  .marquee-track span b{ color:var(--brass-2); font-weight:500; }
+  @keyframes scrollmarquee{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
+
+  /* ============================================================
+     SHARED SECTION HEADERS
+     ============================================================ */
+  .section-pad{ padding:clamp(5rem,10vw,9rem) 0; }
+  .section-head{ max-width:46rem; margin-bottom:clamp(2.5rem,5vw,4.5rem); }
+  .section-head h2{ font-size:clamp(2.2rem,4.4vw,3.6rem); margin-top:1rem; color:var(--cream); }
+  .section-head p{ margin-top:1.2rem; color:var(--smoke); font-size:1.05rem; line-height:1.7; max-width:38ch; }
+
+  /* ============================================================
+     ABOUT
+     ============================================================ */
+  .about{ background:var(--bg); }
+  .about-grid{ display:grid; grid-template-columns:1.1fr 0.9fr; gap:clamp(2rem,6vw,6rem); align-items:start; }
+  @media (max-width:900px){ .about-grid{ grid-template-columns:1fr; } }
+  .about-copy p{ color:var(--smoke); font-size:1.05rem; line-height:1.85; margin-bottom:1.4rem; max-width:52ch; }
+  .about-copy strong{ color:var(--cream); font-weight:500; }
+  .about-quote{
+    font-family:var(--display); font-style:italic; font-size:1.4rem; color:var(--brass-2);
+    border-left:2px solid var(--brass); padding-left:1.3rem; margin:2rem 0; line-height:1.5;
+  }
+  .stat-board{ display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); border:1px solid var(--line); }
+  .stat-cell{ background:var(--bg-raise); padding:1.8rem 1.6rem; }
+  .stat-num{ font-family:var(--mono); font-size:clamp(1.8rem,3vw,2.6rem); color:var(--brass-2); }
+  .stat-label{ font-size:0.75rem; letter-spacing:0.05em; color:var(--smoke); margin-top:0.5rem; text-transform:uppercase; font-family:var(--mono); }
+
+  /* ============================================================
+     TABLES & FACILITIES — signature scan-reveal section
+     ============================================================ */
+  .tables{ background:var(--bg-raise); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .table-cards{ display:grid; grid-template-columns:repeat(3,1fr); gap:1.5px; background:var(--line); border:1px solid var(--line); }
+  @media (max-width:900px){ .table-cards{ grid-template-columns:1fr; } }
+  .table-card{
+    background:var(--bg-raise); padding:2.4rem 2rem; min-height:420px;
+    display:flex; flex-direction:column; justify-content:flex-end;
+    position:relative; overflow:hidden;
+  }
+  .table-card .scanwrap{ position:absolute; inset:0; }
+  .table-card canvas{ position:absolute; inset:0; width:100%; height:100%; }
+  .table-card .card-fade{
+    position:absolute; inset:0;
+    background:linear-gradient(to top, var(--bg-raise) 10%, rgba(18,21,18,0.2) 55%, transparent 90%);
+  }
+  .table-card-content{ position:relative; z-index:2; }
+  .table-card .num{ font-family:var(--mono); font-size:0.75rem; color:var(--brass-2); letter-spacing:0.1em; }
+  .table-card h3{ font-size:1.7rem; color:var(--cream); margin:0.6rem 0 0.7rem; }
+  .table-card p{ color:var(--smoke); font-size:0.94rem; line-height:1.6; max-width:30ch; }
+  .table-card ul{ list-style:none; margin-top:1rem; display:flex; flex-direction:column; gap:0.4rem; }
+  .table-card li{ font-family:var(--mono); font-size:0.78rem; color:var(--cream); opacity:0.8; }
+  .table-card li::before{ content:'—'; color:var(--brass); margin-right:0.5rem; }
+
+  /* ============================================================
+     STATEMENT / DARK BREAK
+     ============================================================ */
+  .statement{
+    background:var(--bg);
+    padding:clamp(6rem,14vw,10rem) 0;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .statement::before{
+    content:''; position:absolute; left:50%; top:0; width:1px; height:100%;
+    background:linear-gradient(var(--brass), transparent 60%);
+    transform:translateX(-50%); opacity:0.4;
+  }
+  .statement h2{
+    font-size:clamp(2rem,5.4vw,4.4rem);
+    max-width:18em; margin:0 auto; color:var(--cream);
+    line-height:1.2;
+  }
+  .statement h2 em{ color:var(--brass-2); font-style:italic; }
+
+  /* ============================================================
+     KINETIC WORDMARK (letters assemble on scroll)
+     ============================================================ */
+  .kinetic{
+    background:
+      linear-gradient(var(--line) 1px, transparent 1px) 0 0/40px 40px,
+      linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0/40px 40px,
+      var(--felt);
+    height:70vh; min-height:420px;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    overflow:hidden;
+    border-top:1px solid var(--line-2); border-bottom:1px solid var(--line-2);
+  }
+  .kinetic-label{ font-family:var(--mono); font-size:0.78rem; letter-spacing:0.2em; text-transform:uppercase; color:rgba(237,232,222,0.6); margin-bottom:1rem; }
+  .kinetic-word{ display:flex; flex-direction:column; align-items:center; gap:clamp(0.1rem,1vw,0.4rem); }
+  .kinetic-row{ display:flex; gap:clamp(0.3rem,1.6vw,1.1rem); }
+  .kinetic-word .ch{
+    font-family:var(--display); font-weight:500; font-size:clamp(2.6rem,9vw,6.6rem); line-height:1;
+    color:var(--cream);
+  }
+  .kinetic-row:last-child .ch{ color:var(--brass-2); }
+
+  /* ============================================================
+     PRICING
+     ============================================================ */
+  .pricing{ background:var(--bg); }
+  .price-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:1.5px; background:var(--line); border:1px solid var(--line); }
+  @media (max-width:900px){ .price-grid{ grid-template-columns:1fr; } }
+  .price-card{ background:var(--bg-raise); padding:2.6rem 2.2rem; display:flex; flex-direction:column; }
+  .price-card.featured{ background:linear-gradient(180deg, #15281f, var(--bg-raise) 60%); }
+  .price-tier{ font-family:var(--mono); font-size:0.75rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--brass-2); }
+  .price-amount{ font-family:var(--display); font-size:3rem; color:var(--cream); margin:0.9rem 0 0.2rem; }
+  .price-amount span{ font-size:1rem; font-family:var(--mono); color:var(--smoke); }
+  .price-note{ color:var(--smoke); font-size:0.9rem; margin-bottom:1.6rem; }
+  .price-features{ list-style:none; display:flex; flex-direction:column; gap:0.65rem; margin-bottom:2rem; flex:1; }
+  .price-features li{ font-size:0.9rem; color:var(--cream); opacity:0.85; padding-left:1.2rem; position:relative; }
+  .price-features li::before{ content:'✓'; position:absolute; left:0; color:var(--brass-2); }
+  .price-cta{
+    text-align:center; padding:0.85rem; border:1px solid var(--line-2); font-family:var(--mono);
+    font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase; transition:all 0.3s var(--ease);
+  }
+  .price-card.featured .price-cta{ background:var(--brass); color:var(--bg); border-color:var(--brass); }
+  .price-cta:hover{ border-color:var(--brass); color:var(--brass-2); }
+  .price-card.featured .price-cta:hover{ color:var(--bg); background:var(--brass-2); }
+  .pricing-footnote{ margin-top:1.5rem; font-size:0.8rem; color:var(--smoke); font-family:var(--mono); }
+
+  /* ============================================================
+     EVENTS
+     ============================================================ */
+  .events{ background:var(--bg-raise); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .event-row{
+    display:grid; grid-template-columns:8rem 1fr auto; gap:2rem; align-items:center;
+    padding:1.8rem 0; border-bottom:1px solid var(--line);
+  }
+  .event-row:first-of-type{ border-top:1px solid var(--line); }
+  @media (max-width:700px){ .event-row{ grid-template-columns:1fr; gap:0.6rem; } }
+  .event-date{ font-family:var(--mono); font-size:0.85rem; color:var(--brass-2); }
+  .event-name{ font-family:var(--display); font-size:1.5rem; color:var(--cream); }
+  .event-name span{ display:block; font-family:var(--body); font-size:0.85rem; color:var(--smoke); margin-top:0.3rem; }
+  .event-tag{
+    font-family:var(--mono); font-size:0.68rem; letter-spacing:0.08em; text-transform:uppercase;
+    border:1px solid var(--line-2); color:var(--brass-2); padding:0.4rem 0.8rem; border-radius:2px; white-space:nowrap;
+  }
+
+  /* ============================================================
+     CONTACT / BOOK
+     ============================================================ */
+  .contact{ background:var(--bg); }
+  .contact-grid{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,6vw,6rem); }
+  @media (max-width:900px){ .contact-grid{ grid-template-columns:1fr; } }
+  .contact-info dl{ display:flex; flex-direction:column; gap:1.6rem; margin-top:2rem; }
+  .contact-info dt{ font-family:var(--mono); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--brass-2); margin-bottom:0.35rem; }
+  .contact-info dd{ color:var(--cream); font-size:1.05rem; line-height:1.6; }
+
+  .form{ display:flex; flex-direction:column; gap:1.3rem; }
+  .form-row{ display:grid; grid-template-columns:1fr 1fr; gap:1.3rem; }
+  @media (max-width:560px){ .form-row{ grid-template-columns:1fr; } }
+  .field{ display:flex; flex-direction:column; gap:0.5rem; }
+  .field label{ font-family:var(--mono); font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--smoke); }
+  .field input, .field select, .field textarea{
+    background:transparent; border:none; border-bottom:1px solid var(--line);
+    color:var(--cream); font-family:var(--body); font-size:1rem; padding:0.6rem 0.1rem;
+    transition:border-color 0.3s var(--ease);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{ border-color:var(--brass); outline:none; }
+  .field textarea{ resize:vertical; min-height:80px; }
+  .submit-btn{
+    margin-top:0.8rem; align-self:flex-start;
+    background:var(--brass); color:var(--bg); border:none;
+    font-family:var(--mono); font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase;
+    padding:0.95rem 2.2rem; cursor:pointer; transition:background 0.3s var(--ease);
+  }
+  .submit-btn:hover{ background:var(--brass-2); }
+
+  /* ============================================================
+     FOOTER
+     ============================================================ */
+  footer{
+    border-top:1px solid var(--line); padding:2.4rem 0;
+    display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem;
+  }
+  footer .foot-mark{ font-family:var(--display); color:var(--smoke); font-size:0.95rem; }
+  footer .foot-links{ display:flex; gap:1.6rem; font-family:var(--mono); font-size:0.72rem; letter-spacing:0.06em; color:var(--smoke); text-transform:uppercase; }
+  footer .foot-links a:hover{ color:var(--brass-2); }
+
+  .reveal{ opacity:0; transform:translateY(28px); }
+
+  .skip-link{
+    position:absolute; top:-100%; left:1rem; z-index:300;
+    background:var(--brass); color:var(--bg);
+    font-family:var(--mono); font-size:0.8rem; letter-spacing:0.05em;
+    padding:0.8rem 1.2rem; border-radius:2px;
+    transition:top 0.25s var(--ease);
+  }
+  .skip-link:focus{ top:1rem; }
+</style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to content</a>
+
+<nav class="nav">
+  <div class="nav-mark">THE CUE <b>CLUB</b></div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#tables">Tables</a>
+    <a href="#pricing">Membership</a>
+    <a href="#events">Events</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="#contact" class="nav-cta">Book a Table</a>
+  <button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <a href="#about">About</a>
+  <a href="#tables">Tables</a>
+  <a href="#pricing">Membership</a>
+  <a href="#events">Events</a>
+  <a href="#contact">Contact</a>
+  <div class="mobile-menu-foot">Kenpas Hall, Coventry CV3 6AW</div>
+</div>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<header class="hero" id="hero" tabindex="-1">
+  <span id="main-content"></span>
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-vignette"></div>
+  <div class="hero-inner">
+    <div class="eyebrow hero-eyebrow">Coventry · Private Members' Club Est. Kenpas Hall</div>
+    <h1>
+      <span class="line"><span>Where Coventry</span></span>
+      <span class="line"><span><em>Comes to Play</em></span></span>
+    </h1>
+    <div class="hero-foot">
+      <p class="hero-sub">Ten championship pool tables. Two match-grade snooker tables. One room built for the shot that matters.</p>
+      <div class="hero-scroll"><div class="stick"><i></i></div>Scroll</div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span><b>Pool</b> · <b>Snooker</b> · <b>Darts</b> · <b>Poker</b> · Fully Licensed Bar · Sky Sports &amp; TNT Sports · Kenpas Hall, Coventry</span>
+    <span><b>Pool</b> · <b>Snooker</b> · <b>Darts</b> · <b>Poker</b> · Fully Licensed Bar · Sky Sports &amp; TNT Sports · Kenpas Hall, Coventry</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     ABOUT
+     ============================================================ -->
+<section class="about section-pad" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow reveal">About the Club</div>
+      <h2 class="reveal" style="font-family:var(--display); font-size:clamp(2.2rem,4.4vw,3.6rem); margin-top:1rem; color:var(--cream);">
+        Potty about pool.<br>Smitten about snooker.
+      </h2>
+      <div class="about-copy" style="margin-top:2rem;">
+        <p class="reveal"><strong>The Cue Club</strong> is Coventry's high-end private members' club for pool, snooker, darts and poker — built by <strong>Adam Ashley</strong>, two-time Coventry &amp; District Snooker Champion, and <strong>Holly Fletcher</strong>, to bring serious cue sports back to the city without losing the welcome of a proper local.</p>
+        <p class="reveal">New air conditioning, underfloor heating and tuned lighting mean the room plays the same in January as it does in June. Whether you're here for a league night or a quiet frame with a pint, the standard doesn't move.</p>
+        <div class="about-quote reveal">"Stunning inside and out — an absolute must if you like darts, snooker or pool."</div>
+      </div>
+    </div>
+    <div class="stat-board reveal">
+      <div class="stat-cell">
+        <div class="stat-num" data-count="10">00</div>
+        <div class="stat-label">Pool Tables</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num" data-count="2">0</div>
+        <div class="stat-label">Snooker Tables</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num" data-count="4">0</div>
+        <div class="stat-label">Cue Sports Under One Roof</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num" data-count="7">0</div>
+        <div class="stat-label">Days a Week Open</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TABLES & FACILITIES — signature scan-reveal cards
+     ============================================================ -->
+<section class="tables section-pad" id="tables">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Tables &amp; Facilities</div>
+      <h2>Every surface, match-grade.</h2>
+      <p>Nothing on the floor is here to look the part. Every table is specced to the standard players actually compete on.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="table-cards">
+      <div class="table-card reveal" data-scan>
+        <div class="scanwrap"><canvas></canvas></div>
+        <div class="card-fade"></div>
+        <div class="table-card-content">
+          <div class="num">01 / Pool</div>
+          <h3>Supreme Match Tables</h3>
+          <p>Ten tables, Strachan Superfine grey cloth, Aramith Pro Cup balls — the same spec used on the Ultimate Pool Circuit.</p>
+          <ul><li>Bespoke scoreboards</li><li>Tournament rotation</li></ul>
+        </div>
+      </div>
+      <div class="table-card reveal" data-scan>
+        <div class="scanwrap"><canvas></canvas></div>
+        <div class="card-fade"></div>
+        <div class="table-card-content">
+          <div class="num">02 / Snooker</div>
+          <h3>First-Floor Match Room</h3>
+          <p>Two full-size tables, Strachan 6811 gold cloth, professional 1G balls, pockets cut to competition tolerance.</p>
+          <ul><li>New rails &amp; rubbers</li><li>Spectator seating</li></ul>
+        </div>
+      </div>
+      <div class="table-card reveal" data-scan>
+        <div class="scanwrap"><canvas></canvas></div>
+        <div class="card-fade"></div>
+        <div class="table-card-content">
+          <div class="num">03 / Darts &amp; Poker</div>
+          <h3>Club Room</h3>
+          <p>Dedicated oches and a felt table for regular poker nights, plus HD screens for Sky Sports and TNT Sports.</p>
+          <ul><li>League fixtures weekly</li><li>Full bar service</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     STATEMENT BREAK
+     ============================================================ -->
+<section class="statement">
+  <div class="wrap">
+    <h2 class="reveal">A high-end room that still feels like <em>your local.</em></h2>
+  </div>
+</section>
+
+<!-- ============================================================
+     KINETIC WORDMARK
+     ============================================================ -->
+<section class="kinetic" id="kinetic">
+  <div class="kinetic-label">That's the</div>
+  <div class="kinetic-word" id="kinetic-word">
+    <div class="kinetic-row">
+      <span class="ch" data-x="-220" data-y="-140" data-r="-18">C</span>
+      <span class="ch" data-x="240" data-y="-180" data-r="14">U</span>
+      <span class="ch" data-x="-260" data-y="160" data-r="10">E</span>
+    </div>
+    <div class="kinetic-row">
+      <span class="ch" data-x="-300" data-y="130" data-r="-12">C</span>
+      <span class="ch" data-x="290" data-y="-110" data-r="16">L</span>
+      <span class="ch" data-x="-230" data-y="200" data-r="-9">U</span>
+      <span class="ch" data-x="270" data-y="160" data-r="11">B</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PRICING / MEMBERSHIP
+     ============================================================ -->
+<section class="pricing section-pad" id="pricing">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Membership</div>
+      <h2>Play like a member, from day one.</h2>
+      <p>Table time priced to be used, not saved for best. Join for the year or drop in for the day.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card reveal">
+        <div class="price-tier">Day Pass</div>
+        <div class="price-amount">£5 <span>/ day</span></div>
+        <div class="price-note">For guests and first visits</div>
+        <ul class="price-features">
+          <li>Table access, subject to availability</li>
+          <li>Full bar &amp; food menu</li>
+          <li>No commitment</li>
+        </ul>
+        <a href="#contact" class="price-cta">Get a Pass</a>
+      </div>
+      <div class="price-card featured reveal">
+        <div class="price-tier">Full Membership</div>
+        <div class="price-amount">£20 <span>/ year</span></div>
+        <div class="price-note">The standard way to play</div>
+        <ul class="price-features">
+          <li>Priority table booking</li>
+          <li>League &amp; tournament entry</li>
+          <li>Member table rates, every visit</li>
+          <li>Guest passes for friends</li>
+        </ul>
+        <a href="#contact" class="price-cta">Become a Member</a>
+      </div>
+      <div class="price-card reveal">
+        <div class="price-tier">Table Time</div>
+        <div class="price-amount">£25 <span>/ session</span></div>
+        <div class="price-note">Mon–Thu, 12pm–6pm, all day</div>
+        <ul class="price-features">
+          <li>£35 for 6pm–12am (3 hrs)</li>
+          <li>No membership required</li>
+          <li>Walk-ins welcome</li>
+        </ul>
+        <a href="#contact" class="price-cta">Book This Rate</a>
+      </div>
+    </div>
+    <p class="pricing-footnote">* Indicative rates — confirm current pricing with the club before publishing live.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     EVENTS & TOURNAMENTS
+     ============================================================ -->
+<section class="events section-pad" id="events">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Events &amp; Tournaments</div>
+      <h2>Somewhere to test yourself.</h2>
+      <p>Weekly leagues for pool, snooker and darts, plus open tournaments for amateurs and professionals.</p>
+    </div>
+    <div class="event-list">
+      <div class="event-row reveal">
+        <div class="event-date">Weekly</div>
+        <div class="event-name">Pool League Night<span>Doubles &amp; singles fixtures, all divisions</span></div>
+        <div class="event-tag">Members</div>
+      </div>
+      <div class="event-row reveal">
+        <div class="event-date">Weekly</div>
+        <div class="event-name">Snooker League<span>First-floor match room, amateur &amp; pro</span></div>
+        <div class="event-tag">Members</div>
+      </div>
+      <div class="event-row reveal">
+        <div class="event-date">Monthly</div>
+        <div class="event-name">Ultimate Pool Masters Qualifier<span>Double elimination, first to 8 / first to 5</span></div>
+        <div class="event-tag">Open Entry</div>
+      </div>
+      <div class="event-row reveal">
+        <div class="event-date">Monthly</div>
+        <div class="event-name">Darts Open<span>Club room oches, all skill levels</span></div>
+        <div class="event-tag">Open Entry</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT / BOOK
+     ============================================================ -->
+<section class="contact section-pad" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info reveal">
+      <div class="eyebrow">Book a Table</div>
+      <h2 style="font-family:var(--display); font-size:clamp(2.2rem,4.4vw,3.6rem); margin-top:1rem; color:var(--cream);">Get in the room.</h2>
+      <dl>
+        <div>
+          <dt>Address</dt>
+          <dd>Kenpas Hall, Kenpas Highway<br>Coventry, CV3 6AW</dd>
+        </div>
+        <div>
+          <dt>Hours</dt>
+          <dd>Mon–Thu 12pm–12am · Fri 12pm–1am<br>Sat 11am–1am · Sun 11am–12am</dd>
+        </div>
+        <div>
+          <dt>Contact</dt>
+          <dd>holly@cueclubcoventry.com</dd>
+        </div>
+      </dl>
+    </div>
+    <form class="form reveal" onsubmit="event.preventDefault(); this.querySelector('.submit-btn').textContent='Request Sent';">
+      <div class="form-row">
+        <div class="field"><label for="fname">Name</label><input id="fname" type="text" required></div>
+        <div class="field"><label for="fphone">Phone</label><input id="fphone" type="tel"></div>
+      </div>
+      <div class="field"><label for="femail">Email</label><input id="femail" type="email" required></div>
+      <div class="form-row">
+        <div class="field">
+          <label for="ftable">Table</label>
+          <select id="ftable">
+            <option>Pool</option><option>Snooker</option><option>Darts</option><option>Poker</option>
+          </select>
+        </div>
+        <div class="field"><label for="fdate">Date &amp; Time</label><input id="fdate" type="datetime-local"></div>
+      </div>
+      <div class="field"><label for="fmsg">Notes</label><textarea id="fmsg" placeholder="Party size, league night, anything we should know"></textarea></div>
+      <button class="submit-btn" type="submit">Request Booking</button>
+    </form>
+  </div>
+</section>
+
+<footer class="wrap">
+  <div class="foot-mark">THE CUE CLUB — COVENTRY</div>
+  <div class="foot-links">
+    <a href="#">Instagram</a>
+    <a href="#">Facebook</a>
+    <a href="#contact">Membership T&amp;Cs</a>
+  </div>
+</footer>
+
+<!-- ============================================================
+     LIBRARIES
+     ============================================================ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.13/lenis.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
